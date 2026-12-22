@@ -1,0 +1,5 @@
+:HL["/ca-prep-web/_next/static/chunks/3i-jcbd3paw_f.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"ch7-uthe-negotiable-instruments-act-1881-t7-6-negotiation-transfer-of-nego","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"topic","h":96,"c":"$Q2"}]]
+0:{"b":"Q0w9TFtCkU5URhL-myukG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
